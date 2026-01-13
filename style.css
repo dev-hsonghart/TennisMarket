@@ -1,0 +1,33 @@
+.wrap_main{
+    width: 100vw;
+    text-align: center;
+}
+.wrap_title{
+    margin-bottom: 50px;
+}
+
+.cards{
+    display: flex;
+}
+
+.card{
+    width: 33%;
+    text-align: center;
+}
+
+.card_img{
+    width: 60%;
+}
+
+.card_btn{
+    width: 20%;
+    height: 10%;
+}
+
+/* orderlist */
+
+.order_table{
+    border:1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+}
